@@ -12,7 +12,7 @@
 * Additionally, passing days gives us a framework for progressing the narrative of the town.
 
 ### Create and portray a culture
-* The town has it's own unique culture.
+* The town has it's own unique culture and traditions.
 * Both the player character and the player learn about the culture by interacting within it and perceiving the actions of the townspeople.
 
 ### Simulation affects the story
