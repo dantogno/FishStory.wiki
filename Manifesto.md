@@ -1,5 +1,8 @@
+## Monthly
+* Fish Story must be completed in a month!
+
 ## Branching dialog 
-* Fish Story should prove and develop FRB's branching dialog system.
+* The game should prove and develop FRB's branching dialog system.
 
 ## Convey a mystery / horror narrative through the affordances  of a fishing game and RPG town simulation.
 * The game's narrative wraps around a simple fishing minigame, and the game will present itself as a simple fishing game. With the given objective of fishing, the player may recognize the bizarre narrative transpiring around them and choose to participate, or simply keep fishing.
