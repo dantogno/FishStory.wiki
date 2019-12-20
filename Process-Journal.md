@@ -1,5 +1,5 @@
 # 12/16/2019
-Project kickoff! At least we wanted it to be, except we had some unexpected issues with the team installing FRBDK. As a result, Vic decided it was time to move to .Net Core to circumvent the need for installing XNA. Once we get this worked out we will re-officially launch the project. In the meantime, we can do a little preproduction.
+Project kickoff! At least we wanted it to be, except we had some unexpected issues with the team installing FRBDK. As a result, Vic decided it was time to move to .Net Core to circumvent the need for installing XNA. Once we get this worked out we will re-officially launch the project. In the meantime, we can do a little preproduction. Also, Jared is working on building a story editing tool for FlatRedBall, which will also hopefully be ready by the time we relaunch.
 
 # 12/17/2019
 We've come up with a first draft of a project [manifesto](https://github.com/dantogno/FishStory/wiki/Manifesto) and an [outline](https://github.com/dantogno/FishStory/wiki/Game-and-Story-Outline) for the game.
