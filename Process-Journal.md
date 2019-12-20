@@ -1,2 +1,8 @@
 # 12/16/2019
-Project kickoff!
+Project kickoff! At least we wanted it to be, except we had some unexpected issues with the team installing FRBDK. As a result, Vic decided it was time to move to .Net Core to circumvent the need for installing XNA. Once we get this worked out we will re-officially launch the project. In the meantime, we can do a little preproduction.
+
+# 12/17/2019
+We've come up with a first draft of a project [manifesto](https://github.com/dantogno/FishStory/wiki/Manifesto) and an [outline](https://github.com/dantogno/FishStory/wiki/Game-and-Story-Outline) for the game.
+
+#12/20/2019
+We've been sorting through art from a [Patreon creator](https://www.patreon.com/finalbossblues/overview) to use in the project. One possibility to make creating the game's environment less time consuming is to have the whole world be one scene, a single outdoor environment. I want to try and find art for all of the main NPCs and the player before we officially re-launch the project this Monday.
