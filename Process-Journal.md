@@ -11,3 +11,4 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
 # 12/23/2019
 * What time period should the game be set in? In part, it makes sense to let the art we have available inform this. I think the setting should be somewhat rural, as it's meant to be a fishing town. Kat had an idea where the town could be inaccessible for part of the year, for weather reasons. Or alternatively, the player just can't afford to leave initially.
 * I don't think it's important to be super low-tech, but I also don't think it should be futuristic. It seems like the stereotypical cult town is rural / low-tech, presumably because cults can't have people knowing too much about science, the news, etc. 
+* Another question is the player character's backstory. Why are they newly in town? What is their goal? Maybe we can let the player decide for themselves from a few choices based on how they respond to questions from NPCs. Retired, stranded, vacation, etc.
