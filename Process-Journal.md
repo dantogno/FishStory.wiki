@@ -7,3 +7,7 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
 # 12/20/2019
 * We've been sorting through art from a [Patreon creator](https://www.patreon.com/finalbossblues/overview) to use in the project. One possibility to make creating the game's environment less time consuming is to have the whole world be one scene, a single outdoor environment. I want to try and find art for all of the main NPCs and the player before we officially re-launch the project this Monday.
 * I would love to let the player choose (or be randomly assigned) a character of varying age / gender, which could play into the sacrifice variables. But it's probably best to just pick one set player character art for now.
+
+# 12/23/2019
+* What time period should the game be set in? In part, it makes sense to let the art we have available inform this. I think the setting should be somewhat rural, as it's meant to be a fishing town. Kat had an idea where the town could be inaccessible for part of the year, for weather reasons. Or alternatively, the player just can't afford to leave initially.
+* I don't think it's important to be super low-tech, but I also don't think it should be futuristic. It seems like the stereotypical cult town is rural / low-tech, presumably because cults can't have people knowing too much about science, the news, etc. 
