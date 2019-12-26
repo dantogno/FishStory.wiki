@@ -1,0 +1,3 @@
+* [Link to Initial Design Document (Google Docs)](https://docs.google.com/document/d/1_r7w9iaghQxfgrvVA784wVjIKEFIz8mcVrVOMqsH6ak/)
+
+We started this document to flesh out the initial game premise before starting development. Now that we are in development, I think we will be doing most of the documentation in the form of user stories and issues on GitHub, fleshing out ideas in conversations as we begin to develop various features rather than trying to predict everything and document extensively up front. In other words, we're using more of an Agile methodology.
