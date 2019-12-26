@@ -21,3 +21,6 @@ David: We've come up with a first draft of a project [manifesto](https://github.
 
 # 12/26/19
 * David: I'm trying to figure out how the tileset works and practice putting together various building and environment art configurations with the tiles. I found this [link to the asset pack promotional store page](https://finalbossblues.itch.io/future-fantasy) which has some screenshots that might help (we got the files from Patreon and to my knowledge they did not include any such previews).
+* What color should the church be? We have some color options. What color should the other buildings be? It might make sense for the church to stand out.
+* How big should the church be? I think it should feel like a centerpiece of the town, as the religious sacrifice is the focal point of the story. But I don't want it to feel CRAZY big or like a mega church kind of thing. This also relates to how we geographically situate the church.
+* What symbol should go on top of the steeple? There are some options. I feel like we should pick one that is not obviously connected with a major religion so that we can freely define the characteristics of our fictional religion without direct association to real religions.
