@@ -18,3 +18,6 @@ David: We've come up with a first draft of a project [manifesto](https://github.
 * We decided on player character art: ![](https://i.imgur.com/W3lyLws.png)
   * This was generic enough to allow the player to impress a wide variety of qualities onto the player character.
   * We are still interested in allowing the player to be assigned or choose from a variety of character demographics, which factors into the sacrifice in the game's story.
+
+# 12/26/19
+* David: I'm trying to figure out how the tileset works and practice putting together various building and environment art configurations with the tiles. I found this [link to the asset pack promotional store page](https://finalbossblues.itch.io/future-fantasy) which has some screenshots that might help (we got the files from Patreon and to my knowledge they did not include any such previews).
