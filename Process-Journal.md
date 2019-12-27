@@ -43,3 +43,4 @@ David: We've come up with a first draft of a project [manifesto](https://github.
 * We also need to figure out a gimmick for keeping the player in the town. This is to explain why the player doesn't just decide to leave if they determine that the town is creepy.
     * Kat had some ideads about this. For one, it will help if it's an island as opposed to a lake town.
     * We could have some reason that the island is only accessible part of the year, either because of limited boat transport out, difficult weather, etc.
+* I also want to look into setting up tile rules / terrain generation in Tiled so that it's faster to build roads / paths / shoreline, etc.
