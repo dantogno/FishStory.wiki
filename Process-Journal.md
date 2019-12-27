@@ -38,6 +38,7 @@ David: We've come up with a first draft of a project [manifesto](https://github.
     * Housing area(s)
     * Church
     * Docks
+    * Spot to get the fish ID'd (government / administrative building?)
     * Distinct spots to fish (different habitats). We have some different water types (poison water, deep water, etc.) to find spots for. 
 * We also need to figure out a gimmick for keeping the player in the town. This is to explain why the player doesn't just decide to leave if they determine that the town is creepy.
     * Kat had some ideads about this. For one, it will help if it's an island as opposed to a lake town.
