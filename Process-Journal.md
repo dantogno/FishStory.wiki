@@ -32,3 +32,4 @@ David: We've come up with a first draft of a project [manifesto](https://github.
 # 12/27/2019
 * David: I got a decent church built with our tiles. It's pretty close to the reference! There's one small visual artifact due to the tileset not supporting this exact configuration. I could manually add the missing tile to fix it down the road if it bugs us.
     ![](https://i.imgur.com/dAgUnF7.png)
+* In retrospect, this was a good first task because it helped reacquaint me with Tiled.
