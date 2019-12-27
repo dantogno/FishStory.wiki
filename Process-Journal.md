@@ -24,5 +24,7 @@ David: We've come up with a first draft of a project [manifesto](https://github.
 * What color should the church be? We have some color options. What color should the other buildings be? It might make sense for the church to stand out.
 * How big should the church be? I think it should feel like a centerpiece of the town, as the religious sacrifice is the focal point of the story. But I don't want it to feel CRAZY big or like a mega church kind of thing. This also relates to how we geographically situate the church.
 * What symbol should go on top of the steeple? There are some options. I feel like we should pick one that is not obviously connected with a major religion so that we can freely define the characteristics of our fictional religion without direct association to real religions.
+* I was driving in Indiana today and saw a church that seemed to match our tileset art. Could be useful as a reference for layouts.
+    [![](https://i.imgur.com/TezUZ8B.png)](https://maps.app.goo.gl/Q8BpCHuNER6BoHTb9)
 * Here's a screenshot of the game. I think we should scale everything up to 200%, it's too small. But then again, maybe it's just too small on high pixel density monitors?
     ![](https://i.imgur.com/aJ61TEh.png)
