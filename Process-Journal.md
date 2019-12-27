@@ -28,3 +28,7 @@ David: We've come up with a first draft of a project [manifesto](https://github.
     [![](https://i.imgur.com/TezUZ8B.png)](https://maps.app.goo.gl/Q8BpCHuNER6BoHTb9)
 * Here's a screenshot of the game. I think we should scale everything up to 200%, it's too small. But then again, maybe it's just too small on high pixel density monitors?
     ![](https://i.imgur.com/aJ61TEh.png)
+
+# 12/27/2019
+* David: I got a decent church built with our tiles. It's pretty close to the reference! There's one small visual artifact due to the tileset not supporting this exact configuration. I could manually add the missing tile to fix it down the road if it bugs us.
+    ![](https://i.imgur.com/dAgUnF7.png)
