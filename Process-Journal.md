@@ -33,3 +33,12 @@ David: We've come up with a first draft of a project [manifesto](https://github.
 * David: I got a decent church built with our tiles. It's pretty close to the reference! There's one small visual artifact due to the tileset not supporting this exact configuration. I could manually add the missing tile to fix it down the road if it bugs us.
     ![](https://i.imgur.com/dAgUnF7.png)
 * In retrospect, this was a good first task because it helped reacquaint me with Tiled.
+* Now I think the next task is to define the town itself more. I think I'll work on a top down map sketch just to help understand what needs to be in the town and come up with some basic layout ideas to workshop. Here are my thoughts on what we need in the town:
+    * Market area
+    * Housing area(s)
+    * Church
+    * Docks
+    * Distinct spots to fish (different habitats). We have some different water types (poison water, deep water, etc.) to find spots for. 
+* We also need to figure out a gimmick for keeping the player in the town. This is to explain why the player doesn't just decide to leave if they determine that the town is creepy.
+    * Kat had some ideads about this. For one, it will help if it's an island as opposed to a lake town.
+    * We could have some reason that the island is only accessible part of the year, either because of limited boat transport out, difficult weather, etc.
