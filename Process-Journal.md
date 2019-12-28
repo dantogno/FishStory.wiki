@@ -1,26 +1,34 @@
 # 12/16/2019
-David: Project kickoff! At least we wanted it to be, except we had some unexpected issues with the team installing FRBDK. As a result, Vic decided it was time to move to .Net Core to circumvent the need for installing XNA. Once we get this worked out we will re-officially launch the project. In the meantime, we can do a little preproduction. Also, Jared is working on building a story editing tool for FlatRedBall, which will also hopefully be ready by the time we relaunch.
+## David
+Project kickoff! At least we wanted it to be, except we had some unexpected issues with the team installing FRBDK. As a result, Vic decided it was time to move to .Net Core to circumvent the need for installing XNA. Once we get this worked out we will re-officially launch the project. In the meantime, we can do a little preproduction. Also, Jared is working on building a story editing tool for FlatRedBall, which will also hopefully be ready by the time we relaunch.
+* I've never done a project journal with multiple authors. Maybe subheadings for each author under each day will work to clarify the voices.
 
 # 12/17/2019
-David: We've come up with a first draft of a project [manifesto](https://github.com/dantogno/FishStory/wiki/Manifesto) and an [outline](https://github.com/dantogno/FishStory/wiki/Game-and-Story-Outline) for the game.
+## David
+We've come up with a first draft of a project [manifesto](https://github.com/dantogno/FishStory/wiki/Manifesto) and an [outline](https://github.com/dantogno/FishStory/wiki/Game-and-Story-Outline) for the game.
 
 # 12/20/2019
-* David: We've been sorting through art from a [Patreon creator](https://www.patreon.com/finalbossblues/overview) to use in the project. One possibility to make creating the game's environment less time consuming is to have the whole world be one scene, a single outdoor environment. I want to try and find art for all of the main NPCs and the player before we officially re-launch the project this Monday.
-* David: I would love to let the player choose (or be randomly assigned) a character of varying age / gender, which could play into the sacrifice variables. But it's probably best to just pick one set player character art for now.
+## David
+* We've been sorting through art from a [Patreon creator](https://www.patreon.com/finalbossblues/overview) to use in the project. One possibility to make creating the game's environment less time consuming is to have the whole world be one scene, a single outdoor environment. I want to try and find art for all of the main NPCs and the player before we officially re-launch the project this Monday.
+* I would love to let the player choose (or be randomly assigned) a character of varying age / gender, which could play into the sacrifice variables. But it's probably best to just pick one set player character art for now.
 
 # 12/23/2019
-* David: what time period should the game be set in? In part, it makes sense to let the art we have available inform this. I think the setting should be somewhat rural, as it's meant to be a fishing town. Kat had an idea where the town could be inaccessible for part of the year, for weather reasons. Or alternatively, the player just can't afford to leave initially.
+## David
+* What time period should the game be set in? In part, it makes sense to let the art we have available inform this. I think the setting should be somewhat rural, as it's meant to be a fishing town. Kat had an idea where the town could be inaccessible for part of the year, for weather reasons. Or alternatively, the player just can't afford to leave initially.
 * David: I don't think it's important to be super low-tech, but I also don't think it should be futuristic. It seems like the stereotypical cult town is rural / low-tech, presumably because cults can't have people knowing too much about science, the news, etc. 
 * David: Another question is the player character's backstory. Why are they newly in town? What is their goal? Maybe we can let the player decide for themselves from a few choices based on how they respond to questions from NPCs. Retired, stranded, vacation, etc.
-* Kat: I think having more characters would be more interesting than having only a few with deep backstories/interactions, but my mind can be changed. I think having a few more side characters at the expense of uber-long branching dialogue in other places will help it feel more like a town, and would give us more opportunities to explore the idea of different groups of people being affected by the "curse" thing.
-* Kat: I think time period can be pretty vague given the art style, so long as we avoid any of the assets that are high-fantasy or similar. Also, lots of cult-type stories take place during 60s/70s, and I'm not against that.
-* David: We decided to use the ["Future Fantasy"](https://finalbossblues.itch.io/future-fantasy) set because it seemed to be the only one that had any diversity in its character sprites and also included plenty of "modern" tiles and characters, that seem like they would work in a 20th century environment, not just scifi. Also, this is among the largest, well organized sets in the annual Patreon dumps from what I could perceive. 
+* We decided to use the ["Future Fantasy"](https://finalbossblues.itch.io/future-fantasy) set because it seemed to be the only one that had any diversity in its character sprites and also included plenty of "modern" tiles and characters, that seem like they would work in a 20th century environment, not just scifi. Also, this is among the largest, well organized sets in the annual Patreon dumps from what I could perceive. 
 * We decided on player character art: ![](https://i.imgur.com/W3lyLws.png)
   * This was generic enough to allow the player to impress a wide variety of qualities onto the player character.
   * We are still interested in allowing the player to be assigned or choose from a variety of character demographics, which factors into the sacrifice in the game's story.
 
+## Kat
+* I think having more characters would be more interesting than having only a few with deep backstories/interactions, but my mind can be changed. I think having a few more side characters at the expense of uber-long branching dialogue in other places will help it feel more like a town, and would give us more opportunities to explore the idea of different groups of people being affected by the "curse" thing.
+* I think time period can be pretty vague given the art style, so long as we avoid any of the assets that are high-fantasy or similar. Also, lots of cult-type stories take place during 60s/70s, and I'm not against that.
+
 # 12/26/19
-* David: I'm trying to figure out how the tileset works and practice putting together various building and environment art configurations with the tiles. I found this [link to the asset pack promotional store page](https://finalbossblues.itch.io/future-fantasy) which has some screenshots that might help (we got the files from Patreon and to my knowledge they did not include any such previews).
+## David
+* I'm trying to figure out how the tileset works and practice putting together various building and environment art configurations with the tiles. I found this [link to the asset pack promotional store page](https://finalbossblues.itch.io/future-fantasy) which has some screenshots that might help (we got the files from Patreon and to my knowledge they did not include any such previews).
 * What color should the church be? We have some color options. What color should the other buildings be? It might make sense for the church to stand out.
 * How big should the church be? I think it should feel like a centerpiece of the town, as the religious sacrifice is the focal point of the story. But I don't want it to feel CRAZY big or like a mega church kind of thing. This also relates to how we geographically situate the church.
 * What symbol should go on top of the steeple? There are some options. I feel like we should pick one that is not obviously connected with a major religion so that we can freely define the characteristics of our fictional religion without direct association to real religions.
@@ -30,7 +38,8 @@ David: We've come up with a first draft of a project [manifesto](https://github.
     ![](https://i.imgur.com/aJ61TEh.png)
 
 # 12/27/2019
-* David: I got a decent church built with our tiles. It's pretty close to the reference! There's one small visual artifact due to the tileset not supporting this exact configuration. I could manually add the missing tile to fix it down the road if it bugs us.
+## David
+* I got a decent church built with our tiles. It's pretty close to the reference! There's one small visual artifact due to the tileset not supporting this exact configuration. I could manually add the missing tile to fix it down the road if it bugs us.
     ![](https://i.imgur.com/dAgUnF7.png)
 * In retrospect, this was a good first task because it helped reacquaint me with Tiled.
 * Now I think the next task is to define the town itself more. I think I'll work on a top down map sketch just to help understand what needs to be in the town and come up with some basic layout ideas to workshop. Here are my thoughts on what we need in the town:
@@ -50,7 +59,8 @@ David: We've come up with a first draft of a project [manifesto](https://github.
 * I also want to look into setting up tile rules / terrain generation in Tiled so that it's faster to build roads / paths / shoreline, etc.
 
 # 12/28/2019
-* David: I added a bunch of tiles that had the art necessary but were missing from the tileset. I'll show an example. This may be part of the 8x8 pixel vs 16x16 px question that came up the other day. My screenshots may not be pixel perfect here but don't worry I tried hard on the real tilesheet...
+## David
+* I added a bunch of tiles that had the art necessary but were missing from the tileset. I'll show an example. This may be part of the 8x8 pixel vs 16x16 px question that came up the other day. My screenshots may not be pixel perfect here but don't worry I tried hard on the real tilesheet...
     * ![](https://files.gitter.im/vchelaru/StoryMonthly/6Law/image.png)
       * So you can above there's a 9 tile setup here to get all the proper tiling.
     * ![](https://files.gitter.im/vchelaru/StoryMonthly/U4tf/image.png)
