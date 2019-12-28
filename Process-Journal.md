@@ -48,3 +48,13 @@ David: We've come up with a first draft of a project [manifesto](https://github.
     * Kat had some ideads about this. For one, it will help if it's an island as opposed to a lake town.
     * We could have some reason that the island is only accessible part of the year, either because of limited boat transport out, difficult weather, etc.
 * I also want to look into setting up tile rules / terrain generation in Tiled so that it's faster to build roads / paths / shoreline, etc.
+
+# 12/28/2019
+* David: I added a bunch of tiles that had the art necessary but were missing from the tileset. I'll show an example. This may be part of the 8x8 pixel vs 16x16 px question that came up the other day. My screenshots may not be pixel perfect here but don't worry I tried hard on the real tilesheet...
+    * ![](https://files.gitter.im/vchelaru/StoryMonthly/6Law/image.png)
+      * So you can above there's a 9 tile setup here to get all the proper tiling.
+    * ![](https://files.gitter.im/vchelaru/StoryMonthly/U4tf/image.png)
+      * But you can see above here, there are only 4 tiles...
+      * If this were chopped into 8x8 px tiles, it would have all 9 tiles necessary. But in our 16x16 tileset, we are missing the middle edges. (The center tile is provided elsewhere with a variety of variations, in 16x16 format, which is clear as it is just one tile by itself!)
+    * So I've been copying and pasting the center edge section to make that missing piece and add it to our tileset, which seems to tile correctly now:
+      * ![](https://files.gitter.im/vchelaru/StoryMonthly/aKnJ/image.png)
