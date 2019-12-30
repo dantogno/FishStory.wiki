@@ -68,3 +68,15 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
       * If this were chopped into 8x8 px tiles, it would have all 9 tiles necessary. But in our 16x16 tileset, we are missing the middle edges. (The center tile is provided elsewhere with a variety of variations, in 16x16 format, which is clear as it is just one tile by itself!)
     * So I've been copying and pasting the center edge section to make that missing piece and add it to our tileset, which seems to tile correctly now:
       * ![](https://files.gitter.im/vchelaru/StoryMonthly/aKnJ/image.png)
+
+## Jared
+* I made some fishing animations for our player character, by combining the fishing animations of a different character that had them with the character art desired.  It doesn't look perfect, but it doesn't stick out either.  
+    * ![](https://i.imgur.com/4XlPMcJ.png)
+      * +
+    * ![](https://imgur.com/pslRZMy.png)
+      * =
+    * ![](https://i.imgur.com/H7yVDWo.gifv)
+
+* The more difficult task was to create a new animation for fishing up/down in our cardinal directions, but no animation existed to copy and making something from scratch is difficult when you're not an artist.  These are a single frame for now, and hopefully they won't stick out much either.
+      * ![](https://imgur.com/aoJDK7R.png)
+
