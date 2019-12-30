@@ -88,4 +88,6 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
 # 12/30/19
 ## David
 * I created wireframes for the UI today. We are just going with basic lists to save time on creating icons for each item.
+    * [Inventory](https://docs.google.com/drawings/d/1wf8hTtpewOiO-bV0SYsd-a-Wm0y3aWkGEv_cvsHZ6Gc/)
+    * [Shop](https://docs.google.com/drawings/d/1dBItD-wWw5TQLxUfaM9bvbVAphQqXD8_FTFiC7--xAs/)
 * Also, we decided we won't have time to have gamepad support for the UI on this game, as it requires a change to FRB.Forms that we don't have time for on this game.
