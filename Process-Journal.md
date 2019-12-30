@@ -102,3 +102,8 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
     * Another concern is visually designating boundaries in an ocean of water tiles. If I tell the player to fish by the big tree in the southwest to find a shark, just how far away from the big tree can you be? Obviously we can make the zone quite large, but at some point it needs to stop and that exact boundary will not be visible.
     * It could be a nice touch to create border zone / transitional loot tables that have lower odds of getting the shark by the big tree, as well as lower odds of whatever rare fish may be connected to other bordering zones. This would be something I'd consider adding later as a polish element if we have time.
     *  Here is an [example of how the loot table data](https://docs.google.com/spreadsheets/d/1t7uZ2iwgW8eP8dDk4oyq543eU8qtKkyGMC1Fgar2iuM/edit?folder=1IwB5TIeR8-CZsrfnppm912LbSxSY8zLR#gid=0) can be organized.
+* Spent some time thinking about environment collision today.
+    * ![](https://files.gitter.im/vchelaru/StoryMonthly/elIE/image.png) In this situation, I'd like the player to pass through part of the top of the building, as it's more realistic and helps with usability (wider paths).
+    * But if we let the player pass through too far, they can become completely obscured by the tiles drawing in front of them. This is problematic and we'd have to come up with a solution for calling out their position while concealed behind things. Since we don't have a ton of time, I'd prefer to avoid that.
+    * So we're going to make the hitbox on the buildings allow for the player to go 1 tile deep, keeping their head revealed, like the image below:
+    *  ![](https://files.gitter.im/vchelaru/StoryMonthly/lzKs/image.png)
