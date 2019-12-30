@@ -91,3 +91,13 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
     * [Inventory](https://docs.google.com/drawings/d/1wf8hTtpewOiO-bV0SYsd-a-Wm0y3aWkGEv_cvsHZ6Gc/)
     * [Shop](https://docs.google.com/drawings/d/1dBItD-wWw5TQLxUfaM9bvbVAphQqXD8_FTFiC7--xAs/)
 * Also, we decided we won't have time to have gamepad support for the UI on this game, as it requires a change to FRB.Forms that we don't have time for on this game.
+* I had a good design discussion with Vic about how fishing loot tables should work.
+    * We want distinct geographic areas to have their own loot tables. But I was concerned about how to set it up: since we will likely resuse the same water tiles for areas with different loot tables, we can't just add tile properties in Tiled to our water.
+    * Vic mentioned that we can make unique tiles for each loot table that will be placed on a designated layer that will not ultimately draw in the game. This way the visual facade of the water is separate from the data connecting a tile to the loot tables. 
+    * We also discussed how bait should work. Should the properties of bait be universal, or specific to each loot table / section of fishable water?
+    * There was concern that if the rules were not universal, it could become impossible for players to discern the right combinations of bait and location to find a given fish without UI.
+    * But we do want to preserve a sense of exploration and experimentation for players.
+    * We will try to use narrative cues, like NPCs suggesting things to try.
+    * We will also try to maintain consistent rules, like bass like earthworms and sharks like minnows. But the exact weight of catching a fish with a specific bait could vary based on the specific area the player is fishing.
+    * Another concern is visually designating boundaries in an ocean of water tiles. If I tell the player to fish by the big tree in the southwest to find a shark, just how far away from the big tree can you be? Obviously we can make the zone quite large, but at some point it needs to stop and that exact boundary will not be visible.
+    * It could be a nice touch to create border zone / transitional loot tables that have lower odds of getting the shark by the big tree, as well as lower odds of whatever rare fish may be connected to other bordering zones. This would be something I'd consider adding later as a polish element if we have time.
