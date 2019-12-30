@@ -82,5 +82,6 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
     ![](https://i.imgur.com/H7yVDWo.gif)
 
 * The more difficult task was to create a new animation for fishing up/down in our cardinal directions, but no animation existed to copy and making something from scratch is difficult when you're not an artist.  This is my best attempt, only a single frame each for now with hope they won't stick out much from the existing art.
+
     ![](https://imgur.com/NarfBkr.png)
 
