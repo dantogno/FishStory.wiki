@@ -85,3 +85,7 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
 
     ![](https://imgur.com/NarfBkr.png)
 
+# 12/30/19
+## David
+* I created wireframes for the UI today. We are just going with basic lists to save time on creating icons for each item.
+* Also, we decided we won't have time to have gamepad support for the UI on this game, as it requires a change to FRB.Forms that we don't have time for on this game.
