@@ -72,11 +72,15 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
 ## Jared
 * I made some fishing animations for our player character, by combining the fishing animations of a different character that had them with the character art desired.  It doesn't look perfect, but it doesn't stick out either.  
     ![](https://i.imgur.com/4XlPMcJ.png)
+
       +
-    ![](https://imgur.com/pslRZMy.png)
+
+    ![](https://imgur.com/w1ilhOx.png)
+
       =
+
     ![](https://i.imgur.com/H7yVDWo.gif)
 
-* The more difficult task was to create a new animation for fishing up/down in our cardinal directions, but no animation existed to copy and making something from scratch is difficult when you're not an artist.  These are a single frame for now, and hopefully they won't stick out much either.
-    ![](https://imgur.com/aoJDK7R.png)
+* The more difficult task was to create a new animation for fishing up/down in our cardinal directions, but no animation existed to copy and making something from scratch is difficult when you're not an artist.  This is my best attempt, remaining a single frame each for now with hope they won't stick out much from the existing art.
+    ![](https://imgur.com/NarfBkr.png)
 
