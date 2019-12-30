@@ -107,3 +107,7 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
     * But if we let the player pass through too far, they can become completely obscured by the tiles drawing in front of them. This is problematic and we'd have to come up with a solution for calling out their position while concealed behind things. Since we don't have a ton of time, I'd prefer to avoid that.
     * So we're going to make the hitbox on the buildings allow for the player to go 1 tile deep, keeping their head revealed, like the image below:
     *  ![](https://files.gitter.im/vchelaru/StoryMonthly/lzKs/image.png)
+* We might not have time for day / night, but if we do, I'd like to have an homage to
+    ![](https://legendsoflocalization.com/wp-content/uploads/2013/10/castlevania-horrible-night-2.png)
+    * I know everyone hates that screen but I think it would be amusing plus it would give a clear distinction about when counts as night, etc. It makes more sense in our game than Simon's Quest.
+
