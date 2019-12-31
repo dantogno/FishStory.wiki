@@ -112,4 +112,6 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
     * I know everyone hates that screen but I think it would be amusing plus it would give a clear distinction about when counts as night, etc. It makes more sense in our game than Simon's Quest.
 
 # 12/31/2019
+## David
 * Someone in FRB chat asked about the title of the game. For some reason I thought of the movie title "Under the Silver Lake." I like that movie but it has little to do with our game for now at least! But the cadence and sound of the title do feel like a good match. Maybe we could name the game "Under the [adjective] [water noun]."
+* What is the name of this island / town? I'll probably need to refer to it in dialog...
