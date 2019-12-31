@@ -115,3 +115,5 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
 ## David
 * Someone in FRB chat asked about the title of the game. For some reason I thought of the movie title "Under the Silver Lake." I like that movie but it has little to do with our game for now at least! But the cadence and sound of the title do feel like a good match. Maybe we could name the game "Under the [adjective] [water noun]."
 * What is the name of this island / town? I'll probably need to refer to it in dialog...
+* How long does the festival last? AKA, how many story days does the game take place over?
+* It would be cool if, in addition to choosing your gender / age, you could choose your backstory (wealthy vacationer, fishing enthusiast, vagabond). Then your starting gear would change (more money, good fishing equipment, lucky coin? respectively). I have no idea what a lucky coin does but we can think of something :)
