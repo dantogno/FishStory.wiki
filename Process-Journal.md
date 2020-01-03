@@ -138,3 +138,4 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
     * It doesn't seem like we have a lot of material for idle animations. So do we have them walk in place (could look weird), or just stand there motionless (world feels static)?
     * **Vic:** We could do either walk in place or play the frame of animation where neither leg is in front. I like both approaches. Walk in place reminds me of Dragon Warrior :)
     * Yeah, even if it's unrealistic, static characters make the world feel dead and motion helps draw attention to the NPCs. So I say we do something like walk in place unless the "neither leg in front" approach looks good?
+* My default, unconscious, "just get stuff done" reaction was to make the Mayor a man and the festival coordinator a woman. But in the spirit of diversity, I'm going to invert those roles today.
