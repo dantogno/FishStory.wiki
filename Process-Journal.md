@@ -117,3 +117,16 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
 * What is the name of this island / town? I'll probably need to refer to it in dialog...
 * How long does the festival last? AKA, how many story days does the game take place over?
 * It would be cool if, in addition to choosing your gender / age, you could choose your backstory (wealthy vacationer, fishing enthusiast, vagabond). Then your starting gear would change (more money, good fishing equipment, lucky coin? respectively). I have no idea what a lucky coin does but we can think of something :) If you are wealthy, you can check into a nicer living accommodation, otherwise that could be something you could save up for buying.
+
+# 1/2/2020
+## Kat
+* Name Ideas
+    - Ensomme / Ensomm (Ensom is "lonely" in Norwegian)
+    - Havond (hav = sea, ond = evil)
+    - Havville / Haville (hav = sea, ville = general town sound)
+* I was thinking Norwegian because of Midsommar but we can go in a different direction.
+
+## David
+* Happy new year! We named the town Ensomme.
+* I started scripting the beginning of the game in a "MainLevel.cs" file. I'm somewhat concerned this will explode and become tough to follow / manage if the whole game is scripted in one function. As it grows and more structure to the game emerges, I will continue to think about how organize the script logic.
+* Normally I would crusade against magic strings/numbers and try to use serialized data from our CSVs in script / dialog, but we don't have good systems for that setup and we are trying to get this game done in a month, so progress will be prioritized 🤷‍♂ 
