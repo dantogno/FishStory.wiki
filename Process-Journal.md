@@ -130,3 +130,9 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
 * Happy new year! We named the town Ensomme.
 * I started scripting the beginning of the game in a "MainLevel.cs" file. I'm somewhat concerned this will explode and become tough to follow / manage if the whole game is scripted in one function. As it grows and more structure to the game emerges, I will continue to think about how organize the script logic.
 * Normally I would crusade against magic strings/numbers and try to use serialized data from our CSVs in script / dialog, but we don't have good systems for that setup and we are trying to get this game done in a month, so progress will be prioritized 🤷‍♂ 
+
+# 1/3/2020
+## David
+* We had a discussion the other day about the best way to prioritize my work, and we settled on simply building the game in order based on what the player will experience. I think this is smart considering our short timetable. I don't want to spend a bunch of time building stuff that never gets used because we ran out of time. This is also a good way to make sure we don't accumulate too much unfinished "debt" that we won't have time to clear up.
+* I'm working on replacing the test npc with real art. 
+    * It doesn't seem like we have a lot of material for idle animations. So do we have them walk in place (could look weird), or just stand there motionless (world feels static)?
