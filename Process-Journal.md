@@ -136,3 +136,4 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
 * We had a discussion the other day about the best way to prioritize my work, and we settled on simply building the game in order based on what the player will experience. I think this is smart considering our short timetable. I don't want to spend a bunch of time building stuff that never gets used because we ran out of time. This is also a good way to make sure we don't accumulate too much unfinished "debt" that we won't have time to clear up.
 * I'm working on replacing the test npc with real art. 
     * It doesn't seem like we have a lot of material for idle animations. So do we have them walk in place (could look weird), or just stand there motionless (world feels static)?
+    * **Vic:** We could do either walk in place or play the frame of animation where neither leg is in front. I like both approaches. Walk in place reminds me of Dragon Warrior :)
