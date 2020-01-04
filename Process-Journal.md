@@ -150,8 +150,10 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
 ## Jared
 * I've spent the last few days doing the boring work of adding our static images to animation sequences and frames for our NPCs so they can walk around as scripted.  
 * The content we are working with has a walk up/down/left/right for each character, but it is only the farmer with any action frames, props or diversity in available art.  He'll at least be able to idle by digging/wiping his brow, and can exhibit emotions like looking guilty.
+
 ![Farmer digging as idle animation](https://imgur.com/VbkpCmu.gif)
-![Farmer looking guilty animation](https://imgur.com/6S6r47R)
+
+![Farmer looking guilty animation](https://imgur.com/6S6r47R.gif)
 * If we had more time I'd love to find a way to animate the static artwork; in the past I've separate all the pieces of art into layers (face/hair/neck/body/arms/legs/hands/feet), then animating the components via Spriter, but this takes a lot of time per character and results in large amounts of assets.
 * A better approach would be to animate the layer-components procedurally by treating them as sub-objects of the NPC-parent.  This would reduce the created assets, but still take considerable time in the process of separation and in coding a system for dynamic animations, but we could theoretically apply any procedural animation to any NPC with sub-objects for a body.
 * Lastly, if we had unlimited time to work on this project I'd love to find some way to create animations via Machine Learning by using a model trained to apply human-directed cues to static artwork in a method similar to the one described in this [this research paper](https://gfx.cs.princeton.edu/pubs/Willett_2018_AMI/willett_2018.pdf).
