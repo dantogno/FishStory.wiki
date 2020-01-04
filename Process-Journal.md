@@ -139,3 +139,8 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
     * **Vic:** We could do either walk in place or play the frame of animation where neither leg is in front. I like both approaches. Walk in place reminds me of Dragon Warrior :)
     * Yeah, even if it's unrealistic, static characters make the world feel dead and motion helps draw attention to the NPCs. So I say we do something like walk in place unless the "neither leg in front" approach looks good?
 * My default, unconscious, "just get stuff done" reaction was to make the Mayor a man and the festival coordinator a woman. But in the spirit of diversity, I'm going to invert those roles today.
+
+# 1/4/2020
+## David
+* I was trying to decide on what art to use for what NPC, and how to organize the vendor layout in the town for both story and player convenience purposes. I wanted to move the identifier NPC closer to the church, but then he's farther form the dock and the fish monger / bait vendor, which would force a lot of annoying walking around for the player. My solution is to create multiple of the same type of vendors. So I can have fish mongers easily accessible throughout the level, etc.
+* This also helps give more NPCs a role in the town (Kat had a point that more NPCs make the town feel more real and lively). 
