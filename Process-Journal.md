@@ -175,3 +175,17 @@ As of tonight we're 2 weeks done, which means I prob should be wrapping up all c
 * **David**: (I wanted to respond to this)
     * I'm very grateful we have fishing, because I think the project would be very difficult for me to make entertaining without it! I can elaborate.
     * Not just because it puts a lot of pressure on writing to carry, which, for sake of argument we can pretend I could have managed, but because the way the affordances and aesthetic qualities of the top-down RPG aesthetic demand more than that of something like Twine or even Bitsy. For example, in Twine, I can write anything, describe any visual or act, with no expectation of it being visually portrayed. But in the top-down RPG aesthetic, at a certain point audiences expect the visuals to align with the text. I can imagine moments where the visuals downright contrast the text, which is problematic for suspension of disbelief, etc.
+
+# 1/6/2020
+## David
+* I realize I overlooked some complexity / features required by the identification NPC. The game can work without this element. In fact, I think it's fair to question its value.
+    * Pros:
+        - A good role for an NPC in the town that connects with the story
+        - Also creates a role for the black market vendor
+        - Fun Diablo allusion
+        - In theory, the game mechanic of revealing a treasure can be fun, though it probably requires presentation or additional complexity elements (fun animations to build suspense and fanfare, etc.) to fully realize.
+    * Cons:
+        - Development complexity
+        - Extra step for player to do
+
+* I started [a doc for planning and tracking the NPCs](https://docs.google.com/document/d/1wANOyatosk-EsJQ8KHqjwqfdSqt0vXALR5QBZEsqJq0/). This will help me collaborate with Kat and keep things straight. It will also help us conceptualize relationships and motivations for NPCs.
