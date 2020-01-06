@@ -162,3 +162,13 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
 
 * I also coded a quick, simple breathing-simulation by stretching the height/width of the static frames with per-character breathing-rates to see if the team would prefer this approach instead.
 ![Simulated breathing animation](https://imgur.com/qjcF0UI.gif)
+
+# 1/5/2020
+## Vic
+So this is definitely not a "told you so" but for the sake of education...
+We have fishing in place with a single loot table.
+And so far I'd say I've spent ~3 nights.
+If I were to work on the game every single night, that would be 10% of the time spent on fishing which was supposed to be "just push the button and get a fish" but it's prob realistically 15% of my time on the game, and then there's the design time of defining bait, fish, loot tables, etc.
+I don't know how much of an impact it will have on the game quality but I'd say there's a good chance that it will have an impact on it, and that we prob could in the end have made a better game if we did just the story (assuming we do cut it off at 1 month)
+Anyway, that's my evaluation/prediction, will be interesting to see how it goes.
+As of tonight we're 2 weeks done, which means I prob should be wrapping up all core systems in the next half week to week.
