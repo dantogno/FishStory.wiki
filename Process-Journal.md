@@ -189,3 +189,4 @@ As of tonight we're 2 weeks done, which means I prob should be wrapping up all c
         - Extra step for player to do
 
 * I started [a doc for planning and tracking the NPCs](https://docs.google.com/document/d/1wANOyatosk-EsJQ8KHqjwqfdSqt0vXALR5QBZEsqJq0/). This will help me collaborate with Kat and keep things straight. It will also help us conceptualize relationships and motivations for NPCs.
+* I also started a [story beat document](https://github.com/dantogno/FishStory/wiki/Story-Beats). The main purpose is to outline the simplest / easiest to implement story that conveys the central premise of the game (someone is sacrificed based on the fish tally) in a way that is not immediately clear and instead gradually revealed.
