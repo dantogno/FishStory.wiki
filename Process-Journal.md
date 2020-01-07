@@ -205,3 +205,6 @@ As of tonight we're 2 weeks done, which means I prob should be wrapping up all c
     1. Hair color (bald, blonde, brown, black)
     1. Job? Work for the church, work for the government, vendor?
     1. Socioeconomic status? Working class, upper class, poor?
+
+* Researching bait and fish. I suppose we have to use saltwater because of the island setting. Which is a bummer because we miss out on cool bait like nightcrawlers and leeches.
+* It's really hard to figure out what fish should represent each category! I'm trying to find some on the nose names that are still reasonably plausible to fish with bait. For the harder ones, I'll have to come up with a description with subtle hints. For example, the shark can represent youth; it's description can be something about how sharks never stop moving and resist aging.
