@@ -147,6 +147,8 @@ We've come up with a first draft of a project [manifesto](https://github.com/dan
 * I'm also going to move the church down a bit so that you can see it easier from the player start. I want it to feel like a central part of the town, not out in the outskirts. But I also want it to remain at the top of the map for symbolic and layout purposes (it blocks a huge portion behind it and can only face forward, so it makes sense to have the sea behind it).
 * I might also experiment with making the "town square" larger. This will allow me to put the festival coordinator booth in on the square (a central location for story and usability) without blocking the player path through town (the booth would block a huge part of the square in it's current, small form).
 * I also want to add a clear path from the church down to a cliff area where the people can walk down for the sacrifice ceremony and toss someone off. We can have bones and other stuff here to fish up.
+![](https://files.gitter.im/vchelaru/StoryMonthly/7nx3/image.png)
+
 ## Jared
 * I've spent the last few days doing the boring work of adding our static images to animation sequences and frames for our NPCs so they can walk around as scripted.  
 * The content we are working with has a walk up/down/left/right for each character, but it is only the farmer with any action frames, props or diversity in available art.  He'll at least be able to idle by digging/wiping his brow, and can exhibit emotions like looking guilty.
