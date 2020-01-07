@@ -192,3 +192,14 @@ As of tonight we're 2 weeks done, which means I prob should be wrapping up all c
 
 * I started [a doc for planning and tracking the NPCs](https://docs.google.com/document/d/1wANOyatosk-EsJQ8KHqjwqfdSqt0vXALR5QBZEsqJq0/). This will help me collaborate with Kat and keep things straight. It will also help us conceptualize relationships and motivations for NPCs.
 * I also started a [story beat document](https://github.com/dantogno/FishStory/wiki/Story-Beats). The main purpose is to outline the simplest / easiest to implement story that conveys the central premise of the game (someone is sacrificed based on the fish tally) in a way that is not immediately clear and instead gradually revealed.
+
+# 1/7/2020
+## David
+* I'm trying to come up with fish, then I'll think of bait. Then I'll populate the stores.
+* The fish are meant to represent who to sacrifice. So I need to come up with some "Guess Who" type categories of people based on the character art we're using, and then try and come up with fish that could represent those categories.
+* Category ideas:
+    1. Age - young, middle, old
+    1. Sex - M,F
+    1. Visitor or resident
+    1. Facial hair
+    1. Hair color (bald, blonde, brown, black)
