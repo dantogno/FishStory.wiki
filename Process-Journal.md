@@ -203,3 +203,5 @@ As of tonight we're 2 weeks done, which means I prob should be wrapping up all c
     1. Visitor or resident
     1. Facial hair
     1. Hair color (bald, blonde, brown, black)
+    1. Job? Work for the church, work for the government, vendor?
+    1. Socioeconomic status? Working class, upper class, poor?
