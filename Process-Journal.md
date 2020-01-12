@@ -209,3 +209,9 @@ As of tonight we're 2 weeks done, which means I prob should be wrapping up all c
 * Researching bait and fish. I suppose we have to use saltwater because of the island setting. Which is a bummer because we miss out on cool bait like nightcrawlers and leeches.
 * It's really hard to figure out what fish should represent each category! I'm trying to find some on the nose names that are still reasonably plausible to fish with bait. For the harder ones, I'll have to come up with a description with subtle hints. For example, the shark can represent youth; it's description can be something about how sharks never stop moving and resist aging.
 * I originally had earthworms, then nightcrawlers (sounded cooler and I believe more accurate for fishing) but then I realized these are freshwater bait and for salt water people use blood worms and sand worms. Right now I have blood worms as the specific bait item the player can buy, but I wonder if just generic "worm" is better... Being specific adds a bit of extra fishing contextual vibe, but generic may raise fewer questions among players and allow us to generalize more about which fish eat the "worm."
+
+# 1/12/2020
+## David
+* I worked out with Kat which NPC will live where, mainly based on narrative logic and layout convenience. Also considering ease of implementation (what houses we already have) and visual quality.
+* The player is in a trailer. I made the player's trailer be the only home with an open door, to try and signify this is the only one you can interact with / enter.
+* I wanted a central position for this, since you might need to access it from any spot on the map. I also wanted to make the door feel easy to reach, but I think a way to deal with this is to just make the entire trailer interactive and not require super specific positioning to maintain quick ease of use for the player no matter their route of approach.
