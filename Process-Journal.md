@@ -212,6 +212,10 @@ As of tonight we're 2 weeks done, which means I prob should be wrapping up all c
 
 # 1/12/2020
 ## David
-* I worked out with Kat which NPC will live where, mainly based on narrative logic and layout convenience. Also considering ease of implementation (what houses we already have) and visual quality.
+* I worked out with Kat which NPC will live where, mainly based on narrative logic and layout convenience. Also considering ease of implementation (what houses we already have) and visual quality / variety.
 * The player is in a trailer. I made the player's trailer be the only home with an open door, to try and signify this is the only one you can interact with / enter.
 * I wanted a central position for this, since you might need to access it from any spot on the map. I also wanted to make the door feel easy to reach, but I think a way to deal with this is to just make the entire trailer interactive and not require super specific positioning to maintain quick ease of use for the player no matter their route of approach.
+* I also made the player trailer have a distinct red roof to stand out and be easy to describe in text.
+* The outsiders live in trailers, assigned by the town. This includes the conservationist, the player, and two other visiting fishermen. Also the black market npc is in a trailer. I may move his out away from town a bit more. He can have the black roof to represent "black" market 🙄 
+
+* The black market vendor sells for less (since you can skip IDing, and to motivate player to ID). But I like the idea of the BM vendor being more convenient. Maybe he follows you around as you fish?
