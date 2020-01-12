@@ -218,4 +218,4 @@ As of tonight we're 2 weeks done, which means I prob should be wrapping up all c
 * I also made the player trailer have a distinct red roof to stand out and be easy to describe in text.
 * The outsiders live in trailers, assigned by the town. This includes the conservationist, the player, and two other visiting fishermen. Also the black market npc is in a trailer. I may move his out away from town a bit more. He can have the black roof to represent "black" market 🙄 
 
-* The black market vendor sells for less (since you can skip IDing, and to motivate player to ID). But I like the idea of the BM vendor being more convenient. Maybe he follows you around as you fish?
+* The black market vendor sells for less (since you can skip IDing, and to motivate player to ID). But I like the idea of the BM vendor being more convenient. I thought about moving him closer to where the player might fish, but that too variable, and it could get confusing if you are trying to find him and he's not where he used to be. Maybe he follows you around as you fish?
