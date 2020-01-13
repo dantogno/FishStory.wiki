@@ -244,3 +244,14 @@ I'm also torn about whether we should fake some stuff to make it look like NPCs 
 lol "I'll be sure to carve what you have caught into this sign. Don't worry, I'm good at carving"
 * David Antognoli @dantogno 16:15
 haha
+
+# 1/13/2020
+## Jared
+* Didn't quite get it done tonight, but I started adding the night/day cycle.
+* Gotta get a better light texture for the streetlights, but the baseline logic is in.
+![](https://files.gitter.im/vchelaru/StoryMonthly/5qtE/RNHZ4J4dFO.gif)
+* **David:** I like this effect and I see how it adds to the game. But I partly worry about this having a bit of a feature creep ripple effect that I don't know if I have time to react to. I'll explain:
+   1. Does this create expectations for distinct loot tables for day vs night?
+   1. Does this create expectations of distinct NPC behavior for day vs night?
+   1. Do we have to handle what happens if the player does not "go to bed" for the night?
+* However, I absolutely want to have a night scene for the game's finale, so at a minimum we can use it there. And we could use it as a purely aesthetic element if we are comfortable with NO answers for the items I listed above.
