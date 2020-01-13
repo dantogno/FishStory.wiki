@@ -221,3 +221,26 @@ As of tonight we're 2 weeks done, which means I prob should be wrapping up all c
 * The black market vendor sells for less (since you can skip IDing, and to motivate player to ID). But I like the idea of the BM vendor being more convenient. I thought about moving him closer to where the player might fish, but that too variable, and it could get confusing if you are trying to find him and he's not where he used to be. Maybe he follows you around as you fish?
 
 * I just want to make sure people have got all the required fishing gear and understand how to fish before they start advancing days. So I could make an NPC give you the keys to the trailer only if you have caught at least one fish?
+
+* What player-facing terminology should we use for "identifying" fish? I think it makes sense as some sort of beuracratic tabulation. Like you have to have it inspected or tagged before you can sell it legally.
+We could pour on the churchy cult stuff by saying it has to be "blessed" before it can be sold.
+* Vic: If you dont' want to go that extreme, it could be a fishing quota thing.
+Like to prevent overfishing.
+* David: That's reasonable. I'm still not sure what they would call it in the game. Do we still call it "identify" but say that's why you have to have it identified?
+* Vic: Hm, it is tricky because before you identify it you don't know what it is
+So maybe like "You have to record your catch with us. As a bonus we'll even tell you what type of fish it is"
+* David: Record is a good name.
+
+* Vic: Huh, which makes me wonder if the sign should be a sign or if it should be like a log book.
+"Here you can see the fish you've caught."
+* David Antognoli @dantogno 16:14
+Yeah, but I think a sign is easier to see for the player
+We have art that looks kind of like a bulletin board
+* Victor Chelaru @vchelaru 16:15
+Makes sense.
+* David Antognoli @dantogno 16:15
+I'm also torn about whether we should fake some stuff to make it look like NPCs are catching fish
+* Victor Chelaru @vchelaru 16:15
+lol "I'll be sure to carve what you have caught into this sign. Don't worry, I'm good at carving"
+* David Antognoli @dantogno 16:15
+haha
