@@ -263,3 +263,6 @@ haha
 * If a character "mysteriously disappears", I could have the free bait you get from the festival coordinator have some weird description text like, "Is that a fingernail?"
 
 * How do we teach the player the controls? Maybe some starting screen? We just  need to teach the interact button and the inventory menu button (I think?)
+
+* Well I finally feel like we're firing on all cylinders here!
+I guess what I mainly mean is that, at this point, I feel like I know enough about how shit works, plus we have a good enough "plan", plus we have enough of the tools / features built that time I spend on the game really results in playable / finished content. Also it helps my perception of the game being done quite a bit now that the UI looks a million times better, haha
