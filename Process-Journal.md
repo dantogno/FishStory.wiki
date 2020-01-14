@@ -261,3 +261,5 @@ haha
 * **Jared:** A ticket off the island?
 
 * If a character "mysteriously disappears", I could have the free bait you get from the festival coordinator have some weird description text like, "Is that a fingernail?"
+
+* How do we teach the player the controls? Maybe some starting screen? We just  need to teach the interact button and the inventory menu button (I think?)
