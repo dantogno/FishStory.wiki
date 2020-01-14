@@ -255,3 +255,6 @@ haha
    1. Does this create expectations of distinct NPC behavior for day vs night?
    1. Do we have to handle what happens if the player does not "go to bed" for the night?
 * However, I absolutely want to have a night scene for the game's finale, so at a minimum we can use it there. And we could use it as a purely aesthetic element if we are comfortable with NO answers for the items I listed above.
+
+## David
+* I feel like the player needs something to earn / save money to buy other than bait. A perceived goal. Better fishing pole could be an intermediary option. A better house would work too. But I'm not sure we have time for any of that. What could be easy to throw in?
