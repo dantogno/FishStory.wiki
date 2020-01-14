@@ -258,3 +258,4 @@ haha
 
 ## David
 * I feel like the player needs something to earn / save money to buy other than bait. A perceived goal. Better fishing pole could be an intermediary option. A better house would work too. But I'm not sure we have time for any of that. What could be easy to throw in?
+* **Jared:** A ticket off the island?
