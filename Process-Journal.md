@@ -271,10 +271,13 @@ I guess what I mainly mean is that, at this point, I feel like I know enough abo
 ## Jared
 * I took some screenshots of the before-after of adding nine-slices, and the finished night-time effect
 * This is the dialogue of our game using the default, un-styled Forms that the FRBDK helpfully provides in signature Red
+
 ![](https://imgur.com/iazKCf8.gif)
 
 * This is the dialogue after implementing a nineslice of the UI included, and the [Casual Encounters font by Anna Anthropy](https://w.itch.io/world-of-fonts)
+
 ![](https://imgur.com/mHD13iQ.gif)
 
 * And this is polished dialogue, with some minor UI changes, and the finished night-time effect on display
-![](https://i.imgur.com/28QAfyn.gif)
+
+![](https://imgur.com/28QAfyn.gif)
