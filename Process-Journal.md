@@ -278,6 +278,7 @@ I guess what I mainly mean is that, at this point, I feel like I know enough abo
 
 ![](https://imgur.com/mHD13iQ.gif)
 
+![](https://imgur.com/28QAfyn.gif)
 * And this is polished dialogue, with some minor UI changes, and the finished night-time effect on display
 
 ![](https://imgur.com/28QAfyn.gif)
