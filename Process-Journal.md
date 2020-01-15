@@ -288,3 +288,4 @@ I guess what I mainly mean is that, at this point, I feel like I know enough abo
 
 # 1/15/2020
 ## David
+* We will break up the level script into separate functions organized by day. This should make it easier to debug / test specific days by allowing us to run specific day functions more easily.
