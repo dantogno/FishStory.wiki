@@ -280,7 +280,7 @@ I guess what I mainly mean is that, at this point, I feel like I know enough abo
 
 * And this is polished dialogue, with some minor UI changes, and the [the night time effect](https://imgur.com/5fqKWHC.gif)
 
-![This is invisible for some reason](https://imgur.com/5fqKWHC.gif)
+![](https://imgur.com/5fqKWHC.gif)
 
 * Lastly, Vic also added some helpful on-screen control help
 
