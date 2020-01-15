@@ -285,3 +285,6 @@ I guess what I mainly mean is that, at this point, I feel like I know enough abo
 * Lastly, Vic also added some helpful on-screen control help
 
 ![](https://imgur.com/nAPBYY1.gif)
+
+# 1/15/2020
+## David
