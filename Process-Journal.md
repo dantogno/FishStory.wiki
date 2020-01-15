@@ -266,3 +266,15 @@ haha
 
 * Well I finally feel like we're firing on all cylinders here!
 I guess what I mainly mean is that, at this point, I feel like I know enough about how shit works, plus we have a good enough "plan", plus we have enough of the tools / features built that time I spend on the game really results in playable / finished content. Also it helps my perception of the game being done quite a bit now that the UI looks a million times better, haha
+
+# 1/14/2020
+## Jared
+* I took some screenshots of the before-after of adding nine-slices, and the finished night-time effect
+* This is the dialogue of our game using the default, un-styled Forms that the FRBDK helpfully provides in signature Red
+![](https://imgur.com/iazKCf8.gif)
+
+* This is the dialogue after implementing a nineslice of the UI included, and the [Casual Encounters font by Anna Anthropy](https://w.itch.io/world-of-fonts)
+![](https://imgur.com/mHD13iQ.gif)
+
+* And this is polished dialogue, with some minor UI changes, and the finished night-time effect on display
+![](https://imgur.com/28QAfyn.gif)
