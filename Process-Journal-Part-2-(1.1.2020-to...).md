@@ -174,3 +174,20 @@ I guess what I mainly mean is that, at this point, I feel like I know enough abo
 ## Vic
 * Got cliff art and collision in: 
 ![](https://files.gitter.im/vchelaru/StoryMonthly/x7oC/image.png)
+
+# 1/19/2020
+## Jared
+* You can't see it, but I've been working on adding sound effects, choosing appropriate music and balancing volume levels.  I'll be tweaking it some more, but it's nice to have a couple passes in.  
+
+* David described the sound effect he wanted for dialogue appearing as a typewriter, so I used a few different typewriter sound effects from a [free pack](https://forum.unity.com/threads/released-pro-sound-collection-by-gamemaster-audio.370972/) offered by [GameMaster Audio](https://www.gamemasteraudio.com/).  I have it play a random one with every new keystroke, and it sounds good enough for now, but I would like to revise this and have the current sound effect end when the text stops incrementing.
+
+* I also managed to figure out a way to use the coordinates of the idle frame of the NPCs to generate a 16x16 pixel portrait of the NPC currently being spoken to.  It only took about three Gum components, and eight total lines of code over three classes, and works automatically for every NPC so I'm rather happy with it!  I do wonder what will happen when players 'speak' to a sign now, though....
+![Portrait of a Nun in Blue](https://imgur.com/RhrCnMp.png)
+
+![Portrait of a Boy in Red](https://imgur.com/oKGLtUl.png)
+
+* I was worried this character would be off-screen off-center due to his cane, but it actually features well
+![Portrait of a Man with Cane](https://imgur.com/rF9g16T.png)
+
+* Looks like talking to the sign results in the portrait of the last NPC you spoke with - will have to fix that tomorrow, though
+
