@@ -191,3 +191,20 @@ I guess what I mainly mean is that, at this point, I feel like I know enough abo
 
 * Looks like talking to the sign results in the portrait of the last NPC you spoke with - will have to fix that tomorrow, though
 
+# 1/22/2020
+# David
+So my thoughts about the typewriter effect in dialog boxes is that it's meant to sort of emulate the pace of spoken dialog.
+Do you think text for a sign should just appear instantly?
+
+Victor Chelaru @vchelaru 23:32
+Hm.
+
+David Antognoli @dantogno 23:33
+I'm having a hard time thinking of how other games do it
+
+Victor Chelaru @vchelaru 23:33
+That's a question I haven't thought about before.
+
+David Antognoli @dantogno 23:37
+In earthbound it looks like the typewriter happens for signs
+that's good enough for me to not bother changing it in our game lol
