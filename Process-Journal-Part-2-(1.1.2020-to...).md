@@ -227,3 +227,5 @@ that's good enough for me to not bother changing it in our game lol
 
 * We need to come up with threshold for number of specific fish caught that cause specific NPCs to have alternative dialog
 * Choose one character to represent each category of fish (e.g. bald, blonde, male, beard, etc).
+
+* In hindsight, I think we should have made a CSV for NPCs with name, associated fish, isClassRepresentative, etc. At a minimum it would help mitigate typos.
