@@ -208,3 +208,22 @@ That's a question I haven't thought about before.
 David Antognoli @dantogno 23:37
 In earthbound it looks like the typewriter happens for signs
 that's good enough for me to not bother changing it in our game lol
+
+# 1/25/2020
+## David
+* Day 1: establish setting and characters
+* Day 2: characters ask you not to catch specific fish
+* Day 3: Conservationist gone missing and more insidious
+
+* Working with Kat to figure out an outline of the ending.
+* We're gonna use this grim reaper art for "cultist" townsfolk. Everyone is in this garb except the priestess, and the person sacrificed. This can help sell the cult premise.
+* Procession from church down to sacrifice cliff. Can use fades to black to sell time passing and movement rather than showing the full walk if we don't have animation or it takes too long to watch the full walk.
+* Fade to black, splash, gurgle, or male / female scream?
+* Ending only needs priestess and whoever is sacrificed dialog
+   * If priestess is selected, nun takes over as new priestess (in this case she will not have the grim reaper garb)
+   * Conservationist can never be selected because she dies in the story line
+
+* There's a tension between nuance and making sure people "get it"
+
+* We need to come up with threshold for number of specific fish caught that cause specific NPCs to have alternative dialog
+* Choose one character to represent each category of fish (e.g. bald, blonde, male, beard, etc).
