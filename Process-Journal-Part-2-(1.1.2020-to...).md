@@ -229,3 +229,9 @@ that's good enough for me to not bother changing it in our game lol
 * Choose one character to represent each category of fish (e.g. bald, blonde, male, beard, etc).
 
 * In hindsight, I think we should have made a CSV for NPCs with name, associated fish, isClassRepresentative, etc. At a minimum it would help mitigate typos.
+
+# 1/26/2020
+## David
+* I'm working on loot tables. It occurs to me that the relative rarity of fish, combined with the economics of the bait and fish prices will determine the outcome of the games ending on any average playthrough. 
+* I could mitigate this by making everything equally rare with equal sale prices, which would make the outcome essentially random. That doesn't seem great either.
+* I think the best solution is to make it very likely to catch certain fish in certain areas so that the player can pick up on this and have more agency about the type of fish they want to catch. I'll also try to have NPCs indicate where to catch what.
