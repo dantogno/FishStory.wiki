@@ -236,3 +236,4 @@ that's good enough for me to not bother changing it in our game lol
 * I could mitigate this by making everything equally rare with equal sale prices, which would make the outcome essentially random. That doesn't seem great either.
 * I think the best solution is to make it very likely to catch certain fish in certain areas so that the player can pick up on this and have more agency about the type of fish they want to catch. I'll also try to have NPCs indicate where to catch what.
 * That said, I do think players like the loop of earning more money to get better bait to get bigger fish to earn more money, so I do want to somewhat accommodate that with the prices, etc.
+* I'm going to link opposite traits (mother/father, etc.) to opposite loot zones (north/south, etc.).
