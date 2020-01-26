@@ -1,3 +1,12 @@
+# Daily breakdown
+## Day 1
+* Introduce characters and setting
+## Day 2
+* Characters try to influence what you fish
+## Day 3
+* Imply insidious nature of fishing festival
+
+# Original outline
 1. Player character arrives in town.
    1. Mayor introduces fishing festival premise
    1. Player learns that there is no traffic to or from island during festival; they took the last boat.
