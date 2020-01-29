@@ -237,3 +237,8 @@ that's good enough for me to not bother changing it in our game lol
 * I think the best solution is to make it very likely to catch certain fish in certain areas so that the player can pick up on this and have more agency about the type of fish they want to catch. I'll also try to have NPCs indicate where to catch what.
 * That said, I do think players like the loop of earning more money to get better bait to get bigger fish to earn more money, so I do want to somewhat accommodate that with the prices, etc.
 * I'm going to link opposite traits (mother/father, etc.) to opposite loot zones (north/south, etc.).
+
+# 1/29/2020
+## David
+* I'm concerned about the usability of our fishing process. Especially because you can lose bait if you cancel early or do it wrong, and if you run out of bait / money the game will be less fun.
+* I think a clear animation for fishing will help players understand that they are fishing and not to spam buttons to figure out why they can't move (and then lose bait). This is tough because we did not have art for that.
