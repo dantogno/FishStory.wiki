@@ -242,3 +242,80 @@ that's good enough for me to not bother changing it in our game lol
 ## David
 * I'm concerned about the usability of our fishing process. Especially because you can lose bait if you cancel early or do it wrong, and if you run out of bait / money the game will be less fun.
 * I think a clear animation for fishing will help players understand that they are fishing and not to spam buttons to figure out why they can't move (and then lose bait). This is tough because we did not have art for that.
+
+# 2/3/2020
+## David
+
+
+David Antognoli @dantogno 12:01
+@Cabrill do you think it would be feasible to add the fishing line animation to all four fishing animation directions? dantogno/FishStory#145
+
+Jared Bagley @Cabrill 12:34
+Yeah, I don't know how good it will look, but the attempt itself is easy enough. I'll give it a try and let you be the judge.
+
+Jared Bagley @Cabrill 12:55
+Alright, let me know 👍
+
+David Antognoli @dantogno 13:55
+@Cabrill wow that was fast! I think the up one works, the down one needs maybe 3x as long of a line due to the southern cliff shoreline we're using:
+ ![](https://files.gitter.im/vchelaru/StoryMonthly/tHDB/image.png)
+I'm not sure how it works but I hope that doesn't cause problems due to the tight packing of the sprites on the sprite sheet?
+
+Jared Bagley @Cabrill 14:07
+I'm going to have to think on that. I think my attempt at animation will look really weird at that length, doubly so if fishing from the docks.
+
+David Antognoli @dantogno 14:37
+I know in some games they don't draw the line and just draw a bobber that animates like it's on the water. That could solve some issues.
+But our side view fishing line does look good most of the time IMO.
+
+Jared Bagley @Cabrill 14:38
+Yeah, the problem is that the height is variable so it's difficult to make it look good regardless of where the player is standing. Even if I put in a dynamic length on the line, I'd still need some way to know what length is required to look good.
+Same goes with a bobber. I'd need to know what tile to place it on, and I think right now we've got a hack in place that says that cliff-side IS the water.
+
+Victor Chelaru @vchelaru 14:38
+@Cabrill why is it variable height?
+
+Jared Bagley @Cabrill 14:38
+Because a cliff looks higher than a dock.
+
+Victor Chelaru @vchelaru 14:38
+If facing down, won't the player always be "up one level"?
+Oh
+So it's only on the dock...
+I see.
+And if you make it always longer, will it look weird on the dock?
+
+Jared Bagley @Cabrill 14:39
+Yeah
+Or, at least that's my assumption.
+
+Victor Chelaru @vchelaru 14:40
+I see.
+But.
+
+Jared Bagley @Cabrill 14:40
+I was thinking a hack of if Player.X > Dock.X, then use short animation.
+Otherwise, use long fishing-line animation.
+
+Victor Chelaru @vchelaru 14:40
+WeirdnessOfLongLengthOnDock < WeirdnessOfFishingIntoCliff ?
+
+Jared Bagley @Cabrill 14:40
+Guess I can implement it and try it out.
+
+Victor Chelaru @vchelaru 14:40
+Yea, or even put a new tile shape collection the same as we do for water
+So you're not hardcoding stuff.
+Lots of options.
+
+Jared Bagley @Cabrill 14:41
+Right.
+
+David Antognoli @dantogno 15:11
+Yeah I think we can live with the long cast on the dock if we need to.
+
+David Antognoli @dantogno 15:20
+lol concept art:
+ ![](https://files.gitter.im/vchelaru/StoryMonthly/q6ki/image.png)
+ ![](https://files.gitter.im/vchelaru/StoryMonthly/ShsP/image.png)
+It's kind of weird but I think I'm OK with it. If you wanted to go hardcore with the dock Y hack I won't stop you :) Or if you want to do the bobber.
