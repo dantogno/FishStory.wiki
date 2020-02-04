@@ -319,3 +319,6 @@ lol concept art:
  ![](https://files.gitter.im/vchelaru/StoryMonthly/q6ki/image.png)
  ![](https://files.gitter.im/vchelaru/StoryMonthly/ShsP/image.png)
 It's kind of weird but I think I'm OK with it. If you wanted to go hardcore with the dock Y hack I won't stop you :) Or if you want to do the bobber.
+
+* There's a little bit of an annoying corner I've designed myself into where the black market vendor doesn't buy on the first day in order to force the player to use the identifier and not mess up the ability to ID 3 fish and complete the trailer key quest. However, now that the townsfolk can go to bed for the night, once the identifier goes to bed, the player is stuck with fish that can't be sold and will go bad the next day.
+* Maybe the black market vendor should not appear until night. On the first day, I can have him appear as soon as the player has the festival key and it is past a certain hour.
