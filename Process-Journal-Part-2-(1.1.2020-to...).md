@@ -322,3 +322,5 @@ It's kind of weird but I think I'm OK with it. If you wanted to go hardcore with
 
 * There's a little bit of an annoying corner I've designed myself into where the black market vendor doesn't buy on the first day in order to force the player to use the identifier and not mess up the ability to ID 3 fish and complete the trailer key quest. However, now that the townsfolk can go to bed for the night, once the identifier goes to bed, the player is stuck with fish that can't be sold and will go bad the next day.
 * Maybe the black market vendor should not appear until night. On the first day, I can have him appear as soon as the player has the festival key and it is past a certain hour.
+
+* Well, the townsfolk wake up and go to bed at various times now while not onscreen. Hopefully this doesn't make them too hard to find! The extra immersion is nice though.
