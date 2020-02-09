@@ -324,3 +324,66 @@ It's kind of weird but I think I'm OK with it. If you wanted to go hardcore with
 * Maybe the black market vendor should not appear until night. On the first day, I can have him appear as soon as the player has the festival key and it is past a certain hour.
 
 * Well, the townsfolk wake up and go to bed at various times now while not onscreen. Hopefully this doesn't make them too hard to find! The extra immersion is nice though.
+
+# 2/9/2020
+## David
+New TMX...I mean, maybe but there may be all kinds of consequences.
+What are you trying to do?
+
+David Antognoli @dantogno 17:26
+We need to script the ending
+of the game
+
+Kat @katkeller 17:26
+And yeah I was thinking about the ending. I was thinking in terms of dialogue, I can write three versions (one for if the priestess is chosen, one for the player, and one for everyone else) and then we can swap out important info like the person's name in code?
+
+David Antognoli @dantogno 17:26
+And it might be easier to be able to place all the NPCs in tiled rather than right a bunch of code moving them
+
+Victor Chelaru @vchelaru 17:26
+I can almost guarantee if you do that, stuff will act weird.
+
+David Antognoli @dantogno 17:26
+haha ok
+
+Victor Chelaru @vchelaru 17:26
+is it a new area?
+
+David Antognoli @dantogno 17:26
+no
+
+Kat @katkeller 17:26
+which thing? the dialogue switching?
+
+David Antognoli @dantogno 17:27
+no loading a new level
+
+Victor Chelaru @vchelaru 17:27
+Yea new TMX would probably cause issues.
+
+Kat @katkeller 17:27
+ahhh okay cool
+
+David Antognoli @dantogno 17:28
+@katkeller yeah I think we can do something like that, let's try and get it looking decent with just one version first, and then expand from there
+@katkeller what time should the player be woke up for the ceremony on day 4?
+If we want it dark out, it needs to be early
+
+Kat @katkeller 17:29
+cool that works for me. I'll write dialogue for the ending along the lines of what I was thinking and then we can change it if need be
+hmmm
+maybe like 3 AM? Witching hour?
+
+David Antognoli @dantogno 17:30
+is that the witching hour?
+
+Kat @katkeller 17:30
+i think
+maybe not
+
+David Antognoli @dantogno 17:30
+I'm not an expert haha
+oh yeah look at that: https://en.wikipedia.org/wiki/Witching_hour
+
+Kat @katkeller 17:31
+yeah it seems like it is in some cultures
