@@ -387,3 +387,9 @@ oh yeah look at that: https://en.wikipedia.org/wiki/Witching_hour
 
 Kat @katkeller 17:31
 yeah it seems like it is in some cultures
+
+# 02/16/2020
+## David
+* It occurs to me that the characters with the most traits are most likely to be chosen for sacrifice. We should try to make it relatively even.
+* It occurs to me that if two characters share the same traits, but one has more traits than the other, the character with fewer traits might be impossible to be chosen. That seems like we might need to fix it.
+* Could add a bit more randomness to the final choice? Probably better to try and balance.
