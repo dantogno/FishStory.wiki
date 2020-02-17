@@ -393,3 +393,5 @@ yeah it seems like it is in some cultures
 * It occurs to me that the characters with the most traits are most likely to be chosen for sacrifice. We should try to make it relatively even.
 * It occurs to me that if two characters share the same traits, but one has more traits than the other, the character with fewer traits might be impossible to be chosen. That seems like we might need to fix it.
 * Could add a bit more randomness to the final choice? Probably better to try and balance.
+* We didn't set up items very well so we can't have items that have the same name with different descriptions. So we need to come up with various names for the messages in bottles
+    * "message in blue bottle," etc.
