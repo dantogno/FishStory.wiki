@@ -401,3 +401,10 @@ yeah it seems like it is in some cultures
 * I've been working on the ending. One realization: each line needs data about the speaker. I'm having to manually set the portrait for the dialog in our cut scenes, and it's a pain. I think we should have set up a CSV for each character with info about the display name, portrait, traits, etc.
 * Found a [drowning](https://freesound.org/people/sarson/sounds/144201/) sound on FreeSound.org. It's kind of feminine, which is problematic since it will be used for any character. I could edit it. I think I'm just going to throw it in there for the sake of speed and getting this thing out the door. If it comes up in playtesting, I can revisit it.
 * Right now, if you catch one of every fish, the game chooses the identifier because of the traits of facial hair and youth. He's old! Could be a bug. But also I might need to look at the traits and come up with some special cases or just totally rethink the logic...
+* The ending waits for a sound effect to finish before loading the title screen
+if the volume was not on
+it would probably appear like the game is frozen for several seconds
+(it's just a black screen with the sound effect playing, by design)
+I guess ideally if the player hit the interact button a few times it would just load the title screen immediately
+but I'm not sure it's worth it
+I should probably just use a shorter sound effect, lol
