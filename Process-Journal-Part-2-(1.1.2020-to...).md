@@ -399,4 +399,4 @@ yeah it seems like it is in some cultures
 # 02/23/2020
 ## David
 * I've been working on the ending. One realization: each line needs data about the speaker. I'm having to manually set the portrait for the dialog in our cut scenes, and it's a pain. I think we should have set up a CSV for each character with info about the display name, portrait, traits, etc.
-* Found a drowning sound on FreeSound.org. It's kind of feminine, which is problematic since it will be used for any character. I could edit it. I think I'm just going to throw it in there for the sake of speed and getting this thing out the door. If it comes up in playtesting, I can revisit it.
+* Found a [drowning](https://freesound.org/people/sarson/sounds/144201/) sound on FreeSound.org. It's kind of feminine, which is problematic since it will be used for any character. I could edit it. I think I'm just going to throw it in there for the sake of speed and getting this thing out the door. If it comes up in playtesting, I can revisit it.
