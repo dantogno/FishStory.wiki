@@ -408,3 +408,5 @@ it would probably appear like the game is frozen for several seconds
 I guess ideally if the player hit the interact button a few times it would just load the title screen immediately
 but I'm not sure it's worth it
 I should probably just use a shorter sound effect, lol
+* We ended up addressing this by playing an animated watery glow effect in the corner once the sound effect starts to indicate visually that something is still happening.
+* My new question is, should we show credits during this sequence? It's somewhat morbid, but could work and be "heavy" lol
