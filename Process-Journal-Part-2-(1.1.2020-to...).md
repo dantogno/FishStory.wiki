@@ -410,3 +410,8 @@ but I'm not sure it's worth it
 I should probably just use a shorter sound effect, lol
 * We ended up addressing this by playing an animated watery glow effect in the corner once the sound effect starts to indicate visually that something is still happening.
 * My new question is, should we show credits during this sequence? It's somewhat morbid, but could work and be "heavy" lol
+
+# 4/8/2020
+It's been a while since I've written an update, just because paid work has picked up and left me little time to work on this project. **All of the dialog is in!** I conducted a [playtest](https://github.com/dantogno/FishStory/wiki/Playtest-observation-on-4-4) that went pretty well.
+
+The big takeaway I had was that we need a way to motivate players to speak with each character each day. The meat of the game is talking to NPCs, and if players don't do that, they miss a lot. We've discussed implementing something similar to Fire Emblem Three Houses where we will put notifications above the heads of NPCs that have new dialog. 
